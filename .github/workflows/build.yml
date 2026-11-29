@@ -147,7 +147,7 @@ jobs:
         with:
           name: firewall-ui-linux-${{ matrix.arch }}
           path: release-assets
-          retention-days: 7
+          retention-days: 3
 
   distributions:
     needs: [binaries, frontend]
@@ -229,4 +229,4 @@ jobs:
         with:
           name: browser-screenshots
           path: ${{ runner.temp }}/browser-shots
-          retention-days: 3
+          retention-days: 1
